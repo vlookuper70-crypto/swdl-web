@@ -1,0 +1,10 @@
+﻿node_modules
+.next
+.env
+.env.local
+.env*.local
+backup_*
+*.bak
+AGENTS.md
+CLAUDE.md
+AUDYT_PRODUKCYJNY_SWDL_WEB.txt

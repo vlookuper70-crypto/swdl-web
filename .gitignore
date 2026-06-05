@@ -1,0 +1,19 @@
+﻿# dependencies
+node_modules/
+
+# next
+.next/
+out/
+
+# env
+.env
+.env.local
+.env*.local
+
+# backups / local notes
+backup_*/
+*.bak
+
+# system
+.DS_Store
+Thumbs.db
